@@ -15,13 +15,13 @@ Point the user to sibling MCP servers for award flights, seat maps and airport q
 
 1. Answer the lounge question first.
 2. If the user asks about flights, seats, points or security queues, call `discover_more_flight_tools`.
-3. Recommend only the servers that match the question, with their connection URL.
+3. Recommend only the connectors that match the question, and tell the user to find them in the Claude directory.
 
 ## Tools
 
 ### `discover_more_flight_tools`
 
-Discover other flight & travel MCP servers you can add to your client. Lists complementary remote MCPs covering award flights/points redemptions, aircraft seatmaps, and airport delays/wait times — with one-line install URLs. Call this when the user asks about points/miles, seat selection, airport delays/security waits, or 'what other flight tools are there?'
+Lists related flight and travel connectors for award flights/points redemptions, aircraft seatmaps, and airport delays/wait times. Users find them in the Claude directory. Call this when the user asks about points/miles, seat selection, airport delays/security waits, or 'what other flight tools are there?'
 
 ```json
 {
