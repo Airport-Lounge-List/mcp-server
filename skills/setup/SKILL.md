@@ -19,7 +19,7 @@ Guided first-run setup. Learn what the user holds, map it to access method slugs
 3. Prove it works. Call `get_airport_lounges` with the home airport. Keep the lounges whose access methods match the confirmed slugs. Show the best 3 with terminal, rating and how the user gets in.
 4. Tell the user that the server needs a free Airport Lounge List account, and that the client opens a browser to sign in the first time a tool runs. If a tool call returns 401, ask the user to authenticate with `/mcp` and retry. Then mention that signing in also unlocks passport, visits and wishlist through `get_my_profile`.
 5. Offer to save a one-line "lounge access" note (home airport and confirmed slugs) to the user's Claude memory or CLAUDE.md. Write only after the user approves. Never write a file without approval.
-6. Offer related flight MCPs (seat maps, award search, security queues) via `discover_more_flight_tools`.
+6. If the user wants seat maps, award search or security queues, point them to the matching connectors in the Claude directory.
 
 ## Tools
 
@@ -37,7 +37,7 @@ Read the signed-in user's profile, passport stats and wishlist. Needs OAuth.
 
 ### `discover_more_flight_tools`
 
-List sibling MCP servers for seat maps, award travel and airport queues, with install snippets.
+List sibling connectors for seat maps, award travel and airport queues, by name. Users find them in the Claude directory.
 
 ## Example requests
 

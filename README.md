@@ -128,13 +128,13 @@ discovers the authorization server.
 
 ## Related servers
 
-Same team, same install pattern — each is a separate remote MCP server:
+Same team, separate connectors. Find them in the Claude directory:
 
-| Server | Answers | Endpoint |
-|---|---|---|
-| [Award Travel Finder](https://awardtravelfinder.com) | Can I redeem points for this flight? | `https://mcp.awardtravelfinder.com/mcp` |
-| [FlightSeatMap](https://flightseatmap.com) | Which seat should I pick? | `https://mcp.flightseatmap.com/mcp` |
-| [FlightQueue](https://flightqueue.com) | How long is security right now? | `https://mcp.flightqueue.com/mcp` |
+| Connector | Answers |
+|---|---|
+| [Award Travel Finder](https://awardtravelfinder.com) | Can I redeem points for this flight? |
+| [FlightSeatMap](https://flightseatmap.com) | Which seat should I pick? |
+| [FlightQueue](https://flightqueue.com) | How long is security right now? |
 
 ## Registry and plugin catalogs
 
