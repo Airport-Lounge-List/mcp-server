@@ -135,6 +135,7 @@ Same team, separate connectors. Find them in the Claude directory:
 | [Award Travel Finder](https://awardtravelfinder.com) | Can I redeem points for this flight? |
 | [FlightSeatMap](https://flightseatmap.com) | Which seat should I pick? |
 | [FlightQueue](https://flightqueue.com) | How long is security right now? |
+| [TrackStays](https://trackstays.com) | Which hotels can I still cancel for free? |
 
 ## Registry and plugin catalogs
 
